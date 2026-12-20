@@ -1,103 +1,134 @@
+<div align="center">
+
 # 🚢 Ro-Ro Ferry Management System
 
-### [Open the live Ro-Ro Ferry demo ↗](https://roro-ferry.freedev.app/Roro-Ferry-Management-System-main/Roro-Ferry-Management-System-main/index.php)
+**Online ticket booking and full administration for a Roll-on/Roll-off ferry service.**
 
-The public demo has checkout disabled.
+[![Live demo](https://img.shields.io/badge/Live-Open_the_demo-3b82f6?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0b0d12)](https://roro-ferry.freedev.app/Roro-Ferry-Management-System-main/Roro-Ferry-Management-System-main/index.php)
+[![PHP](https://img.shields.io/badge/PHP-8-3b82f6?style=for-the-badge&logo=php&logoColor=white&labelColor=0b0d12)](https://www.php.net/)
+[![MySQL](https://img.shields.io/badge/MySQL-Database-3b82f6?style=for-the-badge&logo=mysql&logoColor=white&labelColor=0b0d12)](https://www.mysql.com/)
+[![Bootstrap](https://img.shields.io/badge/Bootstrap-5-3b82f6?style=for-the-badge&logo=bootstrap&logoColor=white&labelColor=0b0d12)](https://getbootstrap.com/)
+[![Docker](https://img.shields.io/badge/Docker-Render-3b82f6?style=for-the-badge&logo=docker&logoColor=white&labelColor=0b0d12)](Dockerfile)
 
-A comprehensive and robust web-based **Ro-Ro (Roll-on/Roll-off) Ferry Ticket Booking and Management System** built using PHP, MySQL, Bootstrap 5, and JavaScript. The system enables passengers to book ferry tickets, select seats, check trip schedules, browse onboard packages/facilities, and pay securely. It also provides a feature-rich Admin Panel for managing trips, bookings, packages, facilities, user queries, and system configurations.
+### [▶ Open the live demo](https://roro-ferry.freedev.app/Roro-Ferry-Management-System-main/Roro-Ferry-Management-System-main/index.php)
 
----
+*Checkout is disabled in the public demo.*
 
-## 🌟 Key Features
-
-### 👤 Passenger (User) Panel
-- **User Authentication**: Secure registration, login, and profile image upload, with integrated email verification.
-- **Trip Search & Booking**: Real-time checking of ferry trip availability, schedules, and pricing.
-- **Interactive Seat Selection**: Graphical seat selection interface for custom seating arrangements.
-- **Onboard Packages & Facilities**: Booking of special cabins, hotels, gym, pool, club, cinema hall, and game zone access.
-- **Checkout**: Legacy Cashfree sandbox integration, disabled by default.
-- **PDF Ticket Generation**: Automatically generates a downloadable PDF ticket with QR codes upon successful payment.
-- **Contact Support**: Dedicated contact form with automated admin notification.
-
-### 🔑 Admin Panel
-- **Dashboard Overview**: High-level statistics on bookings, revenue, active trips, and pending user queries.
-- **Trip & Schedule Management**: Create, edit, and delete ferry trips, schedules, destinations, and fares.
-- **Booking Management**: Track active bookings, verify passenger lists, and handle cancellations/refunds.
-- **Amenities Management**: Dynamically configure onboard features, facilities (gym, pool, etc.), and travel packages.
-- **User Queries**: View and respond to passenger queries sent through the contact form.
-- **Carousel & Settings**: Dynamically update landing page banner carousels, team member sections, and site contact info.
+</div>
 
 ---
 
-## 🛠️ Technology Stack
+## Overview
 
-- **Backend**: PHP (Object-Oriented & Procedural scripts)
-- **Database**: MySQL (Relational database management)
-- **Frontend**: HTML5, CSS3, JavaScript (ES6+), jQuery
-- **CSS Framework**: Bootstrap 5 (with Bootstrap Icons)
-- **Sliders & UI**: Swiper JS (responsive slider panels)
-- **Composer Dependencies**:
-  - `phpmailer/phpmailer`: For SMTP-based transactional emails.
-  - `dompdf/dompdf`: For PDF ticket generation.
-  - `cashfree/cashfree-pg`: Payment gateway integration.
-  - `endroid/qr-code`: Dynamic QR code generation for tickets.
+A web-based **Ro-Ro (Roll-on/Roll-off) ferry ticket booking and management system** built with PHP, MySQL, Bootstrap 5 and JavaScript. Passengers can search trips, pick seats, add onboard packages and download a PDF ticket. Administrators manage trips, bookings, facilities and site content from a dedicated admin panel.
 
----
+Built during the B.Sc. IT programme at VNSGU, Surat (Jan – Apr 2025). The project report is in [`docs/`](docs/).
 
-## 📂 Folder Structure
+## Features
 
-```
-Roro-Ferry-Management-System/
-├── admin/                 # Admin Panel files
-│   ├── ajax/              # AJAX scripts for admin operations
-│   ├── css/               # Admin panel stylesheets
-│   ├── inc/               # Admin template inclusions (header, sidebar)
-│   ├── uploads/           # Carousel, package, and facility images (retained for database links)
-│   └── *.php              # Pages for managing trips, packages, bookings, settings, etc.
-├── ajax/                  # AJAX endpoints for user login, registration, and seating
-├── css/                   # Global and page-specific stylesheets
-├── docs/                  # System documentation and manuals
-├── downloads/             # Generated PDF tickets (contents ignored by Git)
-├── images/                # Static image assets
-├── inc/                   # DB Connection, SMTP configuration, headers, and footers
-├── uploads/               # User uploaded profile pictures (retained for database references)
-├── .gitignore             # Configured Git tracking exclusion list
-├── composer.json          # PHP dependency definitions
-├── composer.lock          # Locked PHP dependency versions
-├── roroferry.sql          # MySQL database schema and seed data
-├── *.php                  # User-facing website files (index, booking, payments, etc.)
-└── README.md              # Project documentation and setup guide (this file)
-```
+<table>
+<tr>
+<td valign="top" width="50%">
 
----
+### 👤 Passenger site
+- **Accounts** – registration, login and profile image, with email verification
+- **Trip search** – availability, schedules and fares
+- **Seat selection** – interactive seat map
+- **Packages & facilities** – cabins, hotel, gym, pool, club, cinema hall and game zone
+- **PDF tickets** – generated with a QR code after booking
+- **Contact form** – with automatic admin notification
+- **Checkout** – legacy Cashfree sandbox integration, off by default
 
-## 🚀 Installation & Setup
+</td>
+<td valign="top" width="50%">
 
-Follow these steps to set up the project locally:
+### 🔑 Admin panel
+- **Dashboard** – bookings, revenue, active trips and open queries
+- **Trips & schedules** – create, edit and remove trips, routes and fares
+- **Bookings** – passenger lists, cancellations and refunds
+- **Amenities** – facilities, features and travel packages
+- **User queries** – read and answer contact messages
+- **Site content** – homepage carousel, team section and contact details
+
+</td>
+</tr>
+</table>
+
+## Technology stack
+
+| Layer | Technologies |
+| --- | --- |
+| **Backend** | PHP 8 (object-oriented and procedural) |
+| **Database** | MySQL – schema and seed data in [`roroferry.sql`](roroferry.sql) |
+| **Frontend** | HTML5, CSS3, JavaScript (ES6+), jQuery, Bootstrap 5, Bootstrap Icons, Swiper JS |
+| **Libraries (Composer)** | `phpmailer/phpmailer` (email), `dompdf/dompdf` (PDF tickets), `endroid/qr-code` (QR codes), `cashfree/cashfree-pg` (payments) |
+| **Deployment** | [`Dockerfile`](Dockerfile) on `php:8.3-apache` and a [`render.yaml`](render.yaml) Blueprint |
+
+## Getting started
 
 ### 1. Prerequisites
-- **Local Web Server**: Install [XAMPP](https://www.apachefriends.org/), WampServer, or Laragon with **PHP 8.0+** and **MySQL**.
-- **Package Manager**: [Composer](https://getcomposer.org/) installed globally.
+- A local server stack with **PHP 8.0+** and **MySQL**, such as [XAMPP](https://www.apachefriends.org/), WampServer or Laragon
+- [Composer](https://getcomposer.org/)
 
-### 2. Clone the Repository
-Clone this repository to your local web server directory (e.g., `C:/xampp/htdocs/`):
+### 2. Clone into your web root
 ```bash
+cd C:/xampp/htdocs
 git clone https://github.com/krunal-018/Roro-Ferry-Management-System.git
+cd Roro-Ferry-Management-System
+composer install
 ```
 
-### 3. Database and dependencies
+### 3. Create the database
+Create an empty MySQL database named `roroferry` and import [`roroferry.sql`](roroferry.sql). The seed contains catalogue, trip and seat data. It does **not** include user accounts, administrator credentials or booking history, so create an admin account in your local database yourself.
 
-Create an empty MySQL database named `roroferry`, then import `roroferry.sql`. This seed includes catalog, trip, and seat data. It omits user accounts, administrator credentials, and booking history. Run `composer install` from the project root.
+### 4. Configure environment variables
+Set these in the Apache or PHP environment:
 
-### 4. Configure the PHP process
-
-| Purpose | Environment variables |
+| Purpose | Variables |
 | --- | --- |
 | Database | `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, `DB_PASSWORD` |
 | Email | `SMTP_HOST`, `SMTP_PORT`, `SMTP_USERNAME`, `SMTP_PASSWORD`, `SMTP_FROM`, `SMTP_FROM_NAME` |
 
-Set these in the environment of Apache or PHP. Provision admin access separately in your local database. The included seed contains no login credentials.
+Then open `http://localhost/Roro-Ferry-Management-System/`.
 
-Checkout and the legacy payment callback routes are disabled by default. Keep `ENABLE_LEGACY_SANDBOX_CHECKOUT` unset on public hosts. The legacy checkout is for isolated local sandbox testing only, with `CASHFREE_APP_ID` and `CASHFREE_SECRET_KEY` supplied from a test account.
+### Run with Docker
+```bash
+docker build -t roro-ferry .
+docker run -p 8080:80 -e DB_HOST=... -e DB_NAME=roroferry -e DB_USER=... -e DB_PASSWORD=... roro-ferry
+```
 
-Before publishing, rotate credentials that appeared in earlier commits and review the tracked project reports and assets. Old commits can still contain the original data.
+## Security notes
+
+- Checkout and the legacy payment callback routes are **disabled by default**. Keep `ENABLE_LEGACY_SANDBOX_CHECKOUT` unset on public hosts.
+- The legacy checkout is only for isolated local sandbox testing, with `CASHFREE_APP_ID` and `CASHFREE_SECRET_KEY` from a test account.
+- The Docker image blocks web access to config folders, `.sql`/`.md`/`.yaml` files and PHP execution in upload folders.
+- Credentials that appeared in earlier commits should be rotated before reuse. Old commits can still contain the original data.
+
+## Project structure
+
+```
+Roro-Ferry-Management-System/
+├── admin/            # Admin panel pages
+│   ├── ajax/         # AJAX handlers for trips, packages, contacts, team, carousel
+│   ├── css/  inc/    # Admin styles and shared header / scripts
+│   └── uploads/      # Carousel, package and facility images
+├── ajax/             # Login, registration and seating endpoints
+├── css/  images/     # Site styles and static images
+├── docs/             # Project report and documentation
+├── inc/              # DB connection, SMTP config, header and footer
+├── uploads/          # User profile pictures
+├── roroferry.sql     # Database schema and seed data
+├── Dockerfile        # PHP 8.3 + Apache image
+├── render.yaml       # Render deployment
+└── *.php             # Passenger pages: index, trip, seat_selection, booking, summary …
+```
+
+---
+
+<div align="center">
+
+Built by **Krunal Kaklotar** · B.Sc. Information Technology, VNSGU Surat
+
+[Live demo](https://roro-ferry.freedev.app/Roro-Ferry-Management-System-main/Roro-Ferry-Management-System-main/index.php) · [Portfolio](https://krunal-018.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/krunal-kaklotar/) · [GitHub](https://github.com/krunal-018)
+
+</div>
